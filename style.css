@@ -1,0 +1,61 @@
+
+body {
+    margin: 0;
+    font-family: Arial;
+    background: #f0f8f0;
+    text-align: center;
+}
+
+header {
+    background: darkgreen;
+    color: white;
+    padding: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+}
+
+section {
+    padding: 40px;
+}
+
+#home {
+    background: lightgreen;
+    padding: 100px 20px;
+}
+
+button {
+    background: green;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+button:hover {
+    background: darkgreen;
+}
+
+.service {
+    display: inline-block;
+    background: white;
+    padding: 20px;
+    margin: 10px;
+    border-radius: 10px;
+    width: 200px;
+}
+
+input {
+    padding: 12px;
+    margin: 10px;
+}
+
+footer {
+    background: darkgreen;
+    color: white;
+    padding: 15px;
+}
